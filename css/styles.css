@@ -51,6 +51,13 @@ footer a img:hover {
     align-items: center;
     margin: 40px 15px;
 }
+
+.informacion1 {
+  display: flex;
+  flex-direction: column;    
+  gap: 20px;              
+}
+
 .informacion1 {
     flex: 1;
 }
@@ -164,40 +171,41 @@ footer a img:hover {
 .informacion5 {
   flex: 1;
   display: flex;
-  flex-direction: column;   
-  align-items: center;   
-  justify-content: center; 
-  gap: 20px;                
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
 }
 
-.informacion5imagen {
-  justify-content: center; 
-  width: 300px;    
-  height: auto;  
-  margin-bottom: 20px;
+.informacion5imagen img {
+  width: 500px; 
+  max-width: 100%; 
+  height: auto;
 }
 
-.informacion5 h4{
-text-align: center; 
+.informacion5redes-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.informacion5redes-container h4 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: bold;
 }
 
 .informacion5redes {
-    display: flex;
-    gap: 15px;
-   justify-content: center;
-   margin: 10px 0px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
 }
 
-footer a img:hover {
+.informacion5redes a img:hover {
   transform: scale(1.2);
 }
 
-.contenedorcontacto {
-    display: flex;
-    gap: 15px;
-    align-items: center;
-    margin: 40px 15px;
-}
 
 @media (max-width: 500px) {
   .contenedorcontacto {
@@ -233,7 +241,7 @@ footer a img:hover {
 
 .galeria {
   display: grid;
-  grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales */
+  grid-template-columns: repeat(3, 1fr); 
   gap: 20px; 
   padding: 15px;
   justify-items: center; 

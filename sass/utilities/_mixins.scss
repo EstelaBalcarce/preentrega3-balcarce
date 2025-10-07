@@ -1,0 +1,18 @@
+@use "variables" as v;
+
+
+@mixin mobile {
+  @media (max-width: 500px) {
+    @content;
+  }
+}
+
+@mixin boton-estilo {
+  background-color: v.$color-fondo-boton;
+  color: v.$color-blanco;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}

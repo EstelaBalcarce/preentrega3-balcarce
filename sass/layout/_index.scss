@@ -1,0 +1,43 @@
+// Import de variables
+@use "../utilities/variables" as *;
+
+// Import Mixin
+@use "../utilities/mixins" as *;
+
+.contenedorindex1 {
+  position: relative;
+  max-width: 100%;
+  height: auto;
+
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .subtitulo {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+    color: $color-blanco;
+    font-size: 22px;
+  }
+}
+
+.contenedorindex2 {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 10px 0;
+
+  a img {
+    transition: transform 0.3s ease;
+  }
+
+  a img:hover {
+    transform: scale(1.2);
+  }
+}

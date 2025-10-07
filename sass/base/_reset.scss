@@ -1,0 +1,47 @@
+
+// Import de variables
+@use "../utilities/variables" as *;
+
+// Import Mixin
+@use "../utilities/mixins" as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+ul, li, p, h3, h4 {
+  font-family: $fuente-principal;
+}
+
+ul {
+  color: $color-principal;
+  font-size: 22px;
+}
+
+li {
+  color: $color-secundario;
+  font-size: 20px;
+}
+
+p {
+  color: $color-texto;
+  font-size: $font-p;
+}
+
+h3 {
+  color: $color-principal;
+  font-size: $font-h3;
+}
+
+h4 {
+  color: $color-principal;
+  font-size: $font-h4;
+}
+

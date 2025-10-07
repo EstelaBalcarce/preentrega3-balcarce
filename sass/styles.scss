@@ -1,0 +1,11 @@
+
+// Import de los archivos secundarios
+@use "../sass/utilities/variables";
+@use "../sass/utilities/mixins" as m;
+@use "../sass/base/reset";
+@use "../sass/layout/header";
+@use "../sass/layout/index";
+@use "../sass/layout/estudio";
+@use "../sass/layout/servicios";
+@use "../sass/layout/contacto";
+@use "../sass/layout/galeria";

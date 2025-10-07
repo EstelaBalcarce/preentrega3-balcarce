@@ -1,0 +1,77 @@
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+.contenedorestudio {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin: 40px 15px;
+
+  .informacion1 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+    img,
+    video {
+      width: 100%;
+      max-width: 100%; 
+      display: block;
+      margin: 0 auto 15px;
+    }
+  }
+
+  .informacion3 {
+    flex: 1;
+    padding: 20px;
+    text-align: center;
+    max-width: 75%;
+    margin: 0 auto;
+
+    h3 {
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: v.$color-principal;
+      font-family: v.$fuente-principal;
+    }
+
+    li {
+      list-style: none;
+      margin: 8px 0;
+      font-size: 20px;
+      color: v.$color-secundario;
+      font-family: v.$fuente-principal;
+    }
+  }
+
+  @include m.mobile {
+    flex-direction: column;
+    align-items: center;
+
+    .informacion1,
+    .informacion3 {
+      flex: none;
+      width: 100%;
+      max-width: 500px;
+    }
+
+    .informacion1 {
+      img,
+      video {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto 15px;
+      }
+    }
+
+    .informacion3 {
+      width: 100%;
+      max-width: 100%;
+      margin: 0 auto;
+      text-align: center;
+    }
+  }
+}

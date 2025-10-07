@@ -1,0 +1,100 @@
+// Import de variables
+@use "../utilities/variables" as *;
+
+// Import Mixin
+@use "../utilities/mixins" as *;
+
+.contenedorcontacto {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin: 40px 15px;
+
+  .informacion4 {
+    flex: 1;
+
+    h3 {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+
+      input,
+      textarea {
+        width: 100%;
+        max-width: 350px;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+      }
+
+      button {
+        @include boton-estilo;
+      }
+    }
+  }
+
+  .informacion5 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+    .informacion5imagen img {
+      width: 500px;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .informacion5redes-container {
+      text-align: center;
+
+      h4 {
+        margin-bottom: 10px;
+      }
+
+      .informacion5redes {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+
+        a img:hover {
+          transform: scale(1.2);
+        }
+      }
+    }
+  }
+
+  @include mobile {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    .informacion4,
+    .informacion5 {
+      width: 100%;
+      max-width: 500px;
+    }
+
+    .informacion4 form {
+      align-items: center;
+
+      input,
+      textarea {
+        max-width: 100%;
+      }
+    }
+  }
+}
